@@ -9,7 +9,7 @@
   "background_color": "#060818",
   "theme_color": "#16265a",
   "icons": [
-    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icono.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }

@@ -1,6 +1,6 @@
 // Guarda el juego en el dispositivo para abrirlo sin conexión.
 // Con conexión siempre pide primero la versión nueva, así que basta con volver a subir index.html.
-const CAJA='frente-oculto-v2',BASE=['./','manifest.json','icono.png'];
+const CAJA='frente-oculto-v3',BASE=['./','manifest.json','icono.png?v=2'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CAJA).then(c=>c.addAll(BASE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k.startsWith('frente-oculto-')&&k!==CAJA).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!=='GET')return;
