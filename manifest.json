@@ -1,0 +1,15 @@
+{
+  "name": "Frente Oculto",
+  "short_name": "Frente Oculto",
+  "description": "Juego de estrategia con fichas ocultas, contra la máquina u online.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#060818",
+  "theme_color": "#16265a",
+  "icons": [
+    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
